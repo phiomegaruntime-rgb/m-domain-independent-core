@@ -1,5 +1,8 @@
 # M - Domain-Independent Recursive Core
 
+> **Current M foundation (2027-01-01): F∞ — infinite flow a priori.** [Start with the account-wide F∞ research navigation](F_INFINITY.md) and [the published foundation note (DOI 10.5281/zenodo.25869102)](https://doi.org/10.5281/zenodo.25869102). Existing text, code, tests, licenses and archived research retain their original scope; OMNIA remains separate.
+
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23086326.svg)](https://doi.org/10.5281/zenodo.23086326)
 
 Core:
