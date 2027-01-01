@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "repository": "phiomegaruntime-rgb/m-domain-independent-core",
+  "reference_commit": "47d668e8c71ef4309b4096d2c0baf4235a528348",
+  "reference_tree": "e1378a4d4099a6f18acab8b8a8649cfdeba735fa",
+  "tree_truncated": false,
+  "original_entries": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fcf5b8c145dccce18fb85f6644326c561d53477",
+      "size": 51
+    },
+    {
+      "path": "M_AI_SVAMP_200_pilot.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52a576f811434fb49d26eb8f25a718eaa09cabe0",
+      "size": 4810
+    },
+    {
+      "path": "M_AI_evidence_v0.1.0.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7942ca6f892bd6b32dc9969f32de60d6d22bd15d",
+      "size": 3630
+    },
+    {
+      "path": "M_IA_cardine_verifica_2026-12-21.zip",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48ed998ee579658ad86db667862481db4bf23817",
+      "size": 592384
+    },
+    {
+      "path": "M_RECURSIVE_PROTOCOL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51059007b6a4f113c336338333e84f59c668dced",
+      "size": 3541
+    },
+    {
+      "path": "M_SVAMP_200_LinkedIn_EN.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e93d114eff3bf6dc9dc1de593f20a7de424df575",
+      "size": 204450
+    },
+    {
+      "path": "M_SVAMP_200_reproduction_2026-12-21.zip",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14a9a4267506b90dbe42762df49b042852c0807b",
+      "size": 63693
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e993bf63e2a008f989308c875b76d5d14f083584",
+      "size": 2987
+    },
+    {
+      "path": "m_core.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ed202bddd4deb43922686b42b7d89bd6ea798a2",
+      "size": 19061
+    },
+    {
+      "path": "m_recursive_protocol.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c57bffa9f26e632485d23fdedc2949d349cbf54",
+      "size": 11391
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b3411897d66f836065339eed3dca9cec01012b95"
+    },
+    {
+      "path": "tests/test_fixed_point_verdicts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07166bfc4e123a44eac1282b57246e06bece3e44",
+      "size": 3544
+    },
+    {
+      "path": "tests/test_m_core.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "785674d6cbba8030ba24a9f7d18a87912fa2cfda",
+      "size": 3625
+    },
+    {
+      "path": "tests/test_protocol_contract.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d02e2418a27b1e6677dbd4a5ea226cfe2792b976",
+      "size": 5035
+    },
+    {
+      "path": "tests/test_recursive_protocol.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21bf4a58fdad5a0df7bc4f78bb4f213b9464d6b8",
+      "size": 2897
+    }
+  ],
+  "reference_branches": [
+    {
+      "name": "case-study/sie-mean-pooling-20261019",
+      "head": "856b2fdeeb17a616795870fdafbbe7335256e47c"
+    },
+    {
+      "name": "main",
+      "head": "47d668e8c71ef4309b4096d2c0baf4235a528348"
+    },
+    {
+      "name": "recursive-substrate-protocol-local",
+      "head": "8ca2697ed4929eebe49ddd1defb55241dab8842c"
+    }
+  ],
+  "release": {
+    "tag": "v0.1.0",
+    "ref_object_sha": "7fa4ec0a45d72fbcc5f27832c6692f16be9be508",
+    "release_id": 401125097
+  },
+  "repository_default_heads": [
+    {
+      "repo": "phiomegaruntime-rgb/ai-assistant-monitoring-eval",
+      "default_branch": "main",
+      "head": "3e24c6f73780c0b4a12e4d59536a59b5cb60b616",
+      "fork": true,
+      "upstream": "alexmontejodeluna/ai-assistant-monitoring-eval"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/AlphaLab-ZeroDisk",
+      "default_branch": "main",
+      "head": "3104eec40a3d20583ad9a435232796c8bfdb8cf0",
+      "fork": true,
+      "upstream": "Thorlan04/AlphaLab-ZeroDisk"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/ASALI",
+      "default_branch": "master",
+      "head": "2d005990127fd7ceac03d22259a3203025ccce6e",
+      "fork": true,
+      "upstream": "srebughini/ASALI"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/aurora",
+      "default_branch": "main",
+      "head": "67759102488dc8159b594269d49a065e2f01f1c4",
+      "fork": true,
+      "upstream": "microsoft/aurora"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/c89d-affine-replay",
+      "default_branch": "main",
+      "head": "77d5651ebbde534734804812f5a5b5cf6f2155a1",
+      "fork": false,
+      "upstream": null
+    },
+    {
+      "repo": "phiomegaruntime-rgb/contradiction-checkpoint",
+      "default_branch": "main",
+      "head": "b4cc9c51406651b9377e568fe717e491ec84650d",
+      "fork": true,
+      "upstream": "nourabulnasr/contradiction-checkpoint"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/DACB-2.0.0-Deterministic-C11-Python-Verification-Framework",
+      "default_branch": "main",
+      "head": "fbafc44d1c4cd0b7e1aec9d029e0aa4e385f5499",
+      "fork": true,
+      "upstream": "fireside25a-beep/DACB-2.0.0-Deterministic-C11-Python-Verification-Framework"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/dds-autodiag",
+      "default_branch": "main",
+      "head": "d31c6cc08a40c6791955486672318a12ed144b2f",
+      "fork": true,
+      "upstream": "Animesh2507/dds-autodiag"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/dh-stratified-tank",
+      "default_branch": "main",
+      "head": "d0bce03e7e4d55121b5e21ab31a5429d048b62b6",
+      "fork": true,
+      "upstream": "DrTol/dh-stratified-tank"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/enterprise-rag-hybrid-search",
+      "default_branch": "main",
+      "head": "400d08165870d5538833b5a353d20a9219e4c977",
+      "fork": true,
+      "upstream": "Yogeshgore07/enterprise-rag-hybrid-search"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/EPyT-Flow",
+      "default_branch": "dev",
+      "head": "908bc6e02c93d0b01938b47e73794b6d9796ecad",
+      "fork": true,
+      "upstream": "WaterFutures/EPyT-Flow"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/ExtractBench",
+      "default_branch": "main",
+      "head": "c84e2eb804e780adb05fe277dd0e34c30ebb4c8e",
+      "fork": true,
+      "upstream": "run-llama/ExtractBench"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/grid-bench",
+      "default_branch": "main",
+      "head": "a33135f33e739cc72997e997b308008e0a414978",
+      "fork": true,
+      "upstream": "m-mirz/grid-bench"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/gridfm-graphkit",
+      "default_branch": "main",
+      "head": "36b360f9087674cac0cdf9888070af27fd0be229",
+      "fork": true,
+      "upstream": "gridfm/gridfm-graphkit"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/intra-handshake-fail",
+      "default_branch": "main",
+      "head": "54c90413aebc9a07eac060f7bd2b1f6d6a891746",
+      "fork": true,
+      "upstream": "muhammad-usama-sardar/intra-handshake-fail"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/KVstream",
+      "default_branch": "main",
+      "head": "411d2ef6d605806be7dd474fd538d6fa7960f408",
+      "fork": true,
+      "upstream": "microsoft/KVstream"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/lethalpath",
+      "default_branch": "main",
+      "head": "0c39342a802c9c89d0e71c3b14f38e8eca69b73d",
+      "fork": true,
+      "upstream": "bhanu-dev82/lethalpath"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/m-domain-independent-core",
+      "default_branch": "main",
+      "head": "47d668e8c71ef4309b4096d2c0baf4235a528348",
+      "fork": false,
+      "upstream": null
+    },
+    {
+      "repo": "phiomegaruntime-rgb/m-omnia-validation",
+      "default_branch": "main",
+      "head": "3704e4df4ef715b769abcdd7ef7ef55ab8b692d7",
+      "fork": false,
+      "upstream": null
+    },
+    {
+      "repo": "phiomegaruntime-rgb/meter-anomaly-pipeline",
+      "default_branch": "main",
+      "head": "8310712fd61c4e0829b3e1833d0e3cff59c4bba6",
+      "fork": true,
+      "upstream": "Darpen24/meter-anomaly-pipeline"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/N-Molecular-Research",
+      "default_branch": "main",
+      "head": "bca460628f0a30275d4ec85f070a88296f2b273c",
+      "fork": true,
+      "upstream": "fireside25a-beep/N-Molecular-Research"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/ncet",
+      "default_branch": "main",
+      "head": "2fb05ffe16e6f43f042f9a09f3ca45e73d7c14d5",
+      "fork": true,
+      "upstream": "xuwkk/ncet"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/openswmm.engine",
+      "default_branch": "develop",
+      "head": "8dd7387c0c9da87446eb7027a9a030f3fff9776e",
+      "fork": true,
+      "upstream": "HydroCouple/openswmm.engine"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/optimizationproblems",
+      "default_branch": "main",
+      "head": "c767b97056e073aa43f03eeb82ca67ac9fbbb728",
+      "fork": true,
+      "upstream": "teorth/optimizationproblems"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/ORP",
+      "default_branch": "master",
+      "head": "6d43acf4b36ed0430b11df393ac638ed58f2995b",
+      "fork": true,
+      "upstream": "OpenSourcePatents/ORP"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/pandapower",
+      "default_branch": "develop",
+      "head": "8775573581e2bbec4e1e133c91db8ffeb2a602cc",
+      "fork": true,
+      "upstream": "e2nIEE/pandapower"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/phi-infinity-runtime",
+      "default_branch": "main",
+      "head": "0cf6bfa71008c871ccbf59e3a0a202640387d65a",
+      "fork": false,
+      "upstream": null
+    },
+    {
+      "repo": "phiomegaruntime-rgb/Pocket-Rocket",
+      "default_branch": "main",
+      "head": "68b435ab314e603172fa4cdaf3186311310a51d9",
+      "fork": true,
+      "upstream": "fireside25a-beep/Pocket-Rocket"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/Predictive-Robot-Intelligence-with-Neural-World-Models",
+      "default_branch": "main",
+      "head": "cfcb27204afc1a7c67ad7d55ae8c7f10a7d33fd1",
+      "fork": true,
+      "upstream": "HARSHAVARDHAN-SEKAR/Predictive-Robot-Intelligence-with-Neural-World-Models"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/RAG_Pipeline",
+      "default_branch": "main",
+      "head": "fa070add19002630839fff38627a60c39965bff8",
+      "fork": true,
+      "upstream": "prakharm138/RAG_Pipeline"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/scipy",
+      "default_branch": "main",
+      "head": "133009c5234df21fe5865ee918284647161bca36",
+      "fork": true,
+      "upstream": "susmita9878/scipy"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/sie",
+      "default_branch": "main",
+      "head": "e566b05a50c1f6ff245079877ef716cd4ded1875",
+      "fork": true,
+      "upstream": "superlinked/sie"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/Simura",
+      "default_branch": "main",
+      "head": "4d8d3881edabe7212b738eb75ce0def65317c7e6",
+      "fork": true,
+      "upstream": "msunkara101/Simura"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/surge",
+      "default_branch": "main",
+      "head": "7a14e1d0d3afc7ecfcddedf2d599dbb1365108fb",
+      "fork": true,
+      "upstream": "amptimal/surge"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/ts-arena-backend",
+      "default_branch": "main",
+      "head": "4e3cd7b1f91cae36647909ead1fbf10b1a4a000d",
+      "fork": true,
+      "upstream": "DAG-UPB/ts-arena-backend"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/VOID-Nonbinary-Physical-Computing",
+      "default_branch": "main",
+      "head": "5c542221894847313cbc10bd794c32d308ecea05",
+      "fork": true,
+      "upstream": "fireside25a-beep/VOID-Nonbinary-Physical-Computing"
+    },
+    {
+      "repo": "phiomegaruntime-rgb/weatherbench2",
+      "default_branch": "main",
+      "head": "ac862e12aeb0fe2515b44f850d495f946e992410",
+      "fork": true,
+      "upstream": "google-research/weatherbench2"
+    }
+  ]
+}
